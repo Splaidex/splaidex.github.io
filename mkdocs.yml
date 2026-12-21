@@ -347,6 +347,8 @@ extra:
     name: Telegram
 extra_css:
 - stylesheets/extra.css
+extra_javascript:
+- javascripts/bg.js
 markdown_extensions:
 - md_in_html
 nav:

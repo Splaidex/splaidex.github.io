@@ -75,7 +75,33 @@ h1::after {
 hr {
   border-color: #cc000044;
 }
-.md-main__inner, .md-content, .md-sidebar, 
+.md-main__inner, .md-content, .md-sidebar,
 .md-sidebar__scrollwrap, .md-nav, body {
   background-color: #000000 !important;
+}
+
+/* ---------- background: red glow + particles ---------- */
+.md-main__inner, .md-content, .md-sidebar,
+.md-sidebar__scrollwrap, .md-nav {
+  background-color: transparent !important;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 55% 45% at 50% 38%, #3a0000 0%, #160000 45%, transparent 75%),
+    radial-gradient(ellipse 120% 60% at 50% 120%, #1a0000 0%, transparent 60%),
+    radial-gradient(ellipse at center, transparent 55%, #000 100%),
+    #030000;
+}
+
+#bg-particles {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
 }
