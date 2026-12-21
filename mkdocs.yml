@@ -3,6 +3,9 @@ extra:
   - id: web
     title: Сайты и веб-сервисы
     title_en: Websites & web services
+  - id: energy
+    title: Энергетика и устройства
+    title_en: Energy & devices
   - id: data
     title: Парсеры и сбор данных
     title_en: Parsers & data collection
@@ -49,6 +52,43 @@ extra:
     - Small businesses
     - Freelancers and agencies
     - Anyone who needs a site in one evening
+  - name: PowerION
+    category: energy
+    images:
+    - /assets/projects/powerion/1.webp
+    - /assets/projects/powerion/2.webp
+    - /assets/projects/powerion/3.webp
+    - /assets/projects/powerion/4.webp
+    - /assets/projects/powerion/5.webp
+    - /assets/projects/powerion/6.webp
+    title: Следит за аккумулятором, когда нет света
+    title_en: Keeps an eye on your battery during blackouts
+    description: Контроль заряда аккумулятора для любого гибридного инвертора — время до отключения, график отключений и предупреждения.
+    description_en: Battery charge monitor for any hybrid inverter — time until shutdown, outage schedule and alerts.
+    problem: Когда отключают свет, никто не знает, сколько ещё продержится аккумулятор, — и техника выключается в самый неподходящий момент.
+    problem_en: During a blackout nobody knows how long the battery will last — and everything shuts down at the worst moment.
+    solution: Программа подключается к любому гибридному инвертору и в реальном времени показывает заряд, сколько ещё хватит аккумулятора и когда следующее отключение. Если заряд падает — предупреждает и подсказывает, что выключить.
+    solution_en: The app connects to any hybrid inverter and shows in real time the charge, how long the battery will last and when the next outage is. When the charge drops, it warns you and suggests what to switch off.
+    features:
+    - Работает с любым гибридным инвертором через донгл Solarman
+    - Показывает заряд и точное время до отключения или полной зарядки
+    - Сама подтягивает график отключений ДТЭК для вашей группы
+    - Предупреждает о критическом заряде и даёт список, что выключить
+    - Виджет на рабочем столе, доступ с телефона, интерфейс RU / UA
+    features_en:
+    - Works with any hybrid inverter via a Solarman dongle
+    - Shows the charge and the exact time until shutdown or full charge
+    - Pulls the DTEK outage schedule for your group automatically
+    - Warns about critical charge and gives a checklist of what to switch off
+    - Desktop widget, access from phones, RU / UA interface
+    audience:
+    - Клубам, офисам и магазинам
+    - Домам с солнечными станциями
+    - Всем, у кого есть резервное питание
+    audience_en:
+    - Clubs, offices and shops
+    - Homes with solar systems
+    - Anyone with backup power
   - name: OLX Monitor
     category: data
     stack: Python, PyQt6, requests, BeautifulSoup

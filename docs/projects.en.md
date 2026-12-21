@@ -15,7 +15,7 @@ hide:
 <div class="pj">
 <div class="pj-prompt"><span>splaidex@portfolio:~$</span> ls ./projects <i class="pj-caret"></i></div>
 <h1 class="pj-h1">{{ 'Projects' if en else 'Проекты' }}<b>_</b></h1>
-<p class="pj-sub">{% if en %}Services and apps that <em>save time</em>: a website builder, data collection from websites, keeping files in order, photo and video processing. I built every project myself — from idea to finished product.{% else %}Сервисы и программы, которые <em>экономят время</em>: конструктор сайтов, сбор данных с сайтов, порядок в файлах, обработка фото и видео. Каждый проект я сделал сам — от идеи до готового продукта.{% endif %}</p>
+<p class="pj-sub">{% if en %}Services and apps that <em>save time</em>: a website builder, backup power monitoring, data collection from websites, keeping files in order, photo and video processing. I built every project myself — from idea to finished product.{% else %}Сервисы и программы, которые <em>экономят время</em>: конструктор сайтов, контроль резервного питания, сбор данных с сайтов, порядок в файлах, обработка фото и видео. Каждый проект я сделал сам — от идеи до готового продукта.{% endif %}</p>
 <div class="pj-layout">
 <div class="pj-list">
 {% for p in projects %}
