@@ -24,10 +24,10 @@ hide:
   </div>
 </div>
 
-<section class="home-section reveal cta">
-<h2>Заказать услугу</h2>
-<p>Опишите задачу — что нужно автоматизировать или сделать. Отвечу в Telegram.</p>
-<a href="https://t.me/imwaited" class="cta-btn" target="_blank" rel="noopener">[ Заказать услугу ]</a>
+<section class="home-section cta" id="cta">
+<h2>Есть задача?</h2>
+<p>Опиши, что нужно автоматизировать, — отвечу в Telegram.</p>
+<a href="https://t.me/imwaited" class="cta-btn" target="_blank" rel="noopener">[ Написать в Telegram ]</a>
 </section>
 
 <style>
@@ -109,10 +109,18 @@ hide:
 
 .cta {
   text-align: center;
-  border: 1px solid #cc000044;
-  background: radial-gradient(ellipse at center, #1a0000 0%, #000 70%);
-  padding: 3rem 1.5rem;
-  box-shadow: 0 0 40px #cc000022;
+  padding: 0.5rem 1.5rem 1rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease, visibility 0s linear 0.7s;
+}
+
+.cta.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 .cta h2 {
@@ -243,6 +251,7 @@ document.addEventListener('DOMContentLoaded', function() {
             typeText('cmd3', 'ls ./portfolio', 80, () => {
               hideCursor('cur3');
               showEl('output3');
+              setTimeout(() => document.getElementById('cta').classList.add('visible'), 600);
             });
           }, 400);
         });
