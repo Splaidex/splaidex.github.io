@@ -4,6 +4,7 @@
   var c = document.createElement('canvas');
   c.id = 'bg-particles';
   c.setAttribute('aria-hidden', 'true');
+  c.style.cssText = 'position:fixed;inset:0;z-index:-1;pointer-events:none;';
   document.body.insertBefore(c, document.body.firstChild);
   var x = c.getContext('2d');
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
