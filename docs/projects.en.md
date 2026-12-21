@@ -1,299 +1,69 @@
 ---
 hide:
+  - navigation
   - toc
 ---
 
-# Projects
-
-{% set lang = i18n_page_locale %}
+{% set lang = 'en' %}
+{% set en = (lang == 'en') %}
 {% set categories = config.extra.project_categories %}
 {% set projects = config.extra.projects %}
+{% set about = '/en/about/' if en else '/about/' %}
 
-<div class="project-nav">
-{% for cat in categories %}<a href="#{{ cat.id }}">{{ cat.title_en if lang == 'en' and cat.title_en else cat.title }}</a>{% endfor %}
-</div>
+<link rel="stylesheet" href="/stylesheets/projects.css">
 
-{% for cat in categories %}
-{% set cat_projects = projects | selectattr('category', 'equalto', cat.id) | list %}
-{% if cat_projects %}
-<h2 id="{{ cat.id }}" class="category-title">{{ cat.title_en if lang == 'en' and cat.title_en else cat.title }}</h2>
-<div class="projects-grid">
-{% for project in cat_projects %}
-{% set description = project.description_en if lang == 'en' and project.description_en else project.description %}
-{% set features = project.features_en if lang == 'en' and project.features_en else project.features %}
-{% set pname = project.name_en if lang == 'en' and project.name_en else project.name %}
-<div class="project-card">
-  {% if project.images %}
-  <div class="project-shot">
-    <img class="shot-main" src="{{ project.images[0] }}" alt="{{ pname }} — screenshot" loading="lazy">
-  </div>
-  {% if project.images | length > 1 %}
-  <div class="shot-thumbs">
-    {% for img in project.images %}<button type="button" class="shot-thumb{% if loop.first %} active{% endif %}" data-src="{{ img }}"><img src="{{ img }}" alt="" loading="lazy"></button>{% endfor %}
-  </div>
-  {% endif %}
-  {% endif %}
-  <div class="project-header">
-    <h3>{{ pname }}</h3>
-    <span class="project-stack">{{ project.stack }}</span>
-  </div>
-  <p class="project-desc">{{ description }}</p>
-  <ul class="project-features">
-    {% for feature in features %}
-    <li>{{ feature }}</li>
-    {% endfor %}
-  </ul>
-  {% if project.code %}
-  <details class="project-code">
-    <summary>{{ 'Code example' if lang == 'en' else 'Пример кода' }}</summary>
-    <pre><code>{{ project.code | e }}</code></pre>
-  </details>
-  {% endif %}
-  {% if project.github %}
-  <a href="{{ project.github }}" class="project-link" target="_blank" rel="noopener">[ GitHub →]</a>
-  {% endif %}
+<div class="pj">
+<div class="pj-prompt"><span>splaidex@portfolio:~$</span> ls ./projects <i class="pj-caret"></i></div>
+<h1 class="pj-h1">{{ 'Projects' if en else 'Проекты' }}<b>_</b></h1>
+<p class="pj-sub">{% if en %}Services and apps that <em>save time</em>: a website builder, data collection from websites, keeping files in order, photo and video processing. I built every project myself — from idea to finished product.{% else %}Сервисы и программы, которые <em>экономят время</em>: конструктор сайтов, сбор данных с сайтов, порядок в файлах, обработка фото и видео. Каждый проект я сделал сам — от идеи до готового продукта.{% endif %}</p>
+<div class="pj-layout">
+<div class="pj-list">
+{% for p in projects %}
+{% set pname = p.name_en if en and p.name_en else p.name %}
+{% set cat = categories | selectattr('id', 'equalto', p.category) | first %}
+{% set imgs = p.images or [] %}
+<article class="pj-item" data-cat="{{ p.category }}">
+<div class="pj-slider{% if imgs | length > 1 %} multi{% endif %}">
+<div class="pj-viewport">
+<div class="pj-bar"><span>{{ p.url | replace('https://', '') if p.url else pname }}</span>{% if imgs | length > 1 %}<span class="pj-n"><b>1</b> / {{ imgs | length }}</span>{% else %}<span class="pj-dots3"></span>{% endif %}</div>
+<div class="pj-track">{% for img in imgs %}<div class="pj-slide{% if loop.first %} on{% endif %}"><img src="{{ img }}" alt="{{ pname }} — {{ 'screenshot' if en else 'скриншот' }} {{ loop.index }}" loading="lazy" draggable="false"></div>{% endfor %}</div>
 </div>
+{% if imgs | length > 1 %}<button type="button" class="pj-arrow prev" aria-label="{{ 'Back' if en else 'Назад' }}" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="{{ 'Next' if en else 'Вперёд' }}">›</button>
+<div class="pj-dots">{% for img in imgs %}<button type="button" aria-label="{{ loop.index }}" aria-current="{{ 'true' if loop.first else 'false' }}"></button>{% endfor %}<span class="pj-hint">{{ 'swipe ←→' if en else 'листайте ←→' }}</span></div>{% endif %}
+</div>
+<div class="pj-info">
+<div class="pj-cat">{{ cat.title_en if en and cat.title_en else cat.title }}</div>
+<h2 class="pj-title">{{ p.title_en if en and p.title_en else p.title }}</h2>
+<div class="pj-name">{{ pname }}{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ 'open website ↗' if en else 'открыть сайт ↗' }}</a>{% endif %}{% if p.github %}<a href="{{ p.github }}" target="_blank" rel="noopener">GitHub ↗</a>{% endif %}</div>
+<div class="pj-ps">
+<div><b>{{ 'Problem' if en else 'Задача' }}</b><p>{{ p.problem_en if en and p.problem_en else p.problem }}</p></div>
+<div class="sol"><b>{{ 'Solution' if en else 'Решение' }}</b><p>{{ p.solution_en if en and p.solution_en else p.solution }}</p></div>
+</div>
+<ul class="pj-feats">{% for f in (p.features_en if en and p.features_en else p.features) %}<li>{{ f }}</li>{% endfor %}</ul>
+{% set aud = p.audience_en if en and p.audience_en else p.audience %}
+{% if aud %}<div class="pj-fit"><b>{{ 'Useful for:' if en else 'Кому пригодится:' }}</b>{% for a in aud %}<span>{{ a }}</span>{% endfor %}</div>{% endif %}
+{% if p.stack %}<details class="pj-dev"><summary>{{ 'For developers: stack and code' if en else 'Для разработчиков: технологии и код' }}</summary>
+<div class="pj-stack">{% for s in p.stack.split(',') %}<span>{{ s | trim }}</span>{% endfor %}</div>
+{% if p.code %}<div class="pj-code"><header>{{ 'code sample' if en else 'пример кода' }}</header><pre>{{ p.code | e }}</pre></div>{% endif %}
+</details>{% endif %}
+</div>
+</article>
 {% endfor %}
+<section class="pj-cta">
+<div><h3>{{ 'Need a similar tool for your task?' if en else 'Нужна похожая программа под вашу задачу?' }}</h3>
+<p>{{ 'Describe what you currently do by hand — I will tell you whether it can be automated and how.' if en else 'Опишите, что сейчас приходится делать вручную, — подскажу, можно ли это автоматизировать и как.' }}</p></div>
+<a class="pj-btn" href="{{ about }}">{{ 'Discuss a task' if en else 'Обсудить задачу' }}</a>
+</section>
 </div>
-{% endif %}
-{% endfor %}
+<aside class="pj-side" aria-label="{{ 'Project filter' if en else 'Фильтр проектов' }}">
+<h4><span>//</span> {{ 'Categories' if en else 'Категории' }}</h4>
+<div class="pj-flags">
+<button type="button" class="pj-flag" data-f="all" aria-pressed="true">{{ 'All projects' if en else 'Все проекты' }}<i>{{ projects | length }}</i></button>
+{% for c in categories %}{% set n = projects | selectattr('category', 'equalto', c.id) | list | length %}{% if n %}<button type="button" class="pj-flag" data-f="{{ c.id }}" aria-pressed="false">{{ c.title_en if en and c.title_en else c.title }}<i>{{ n }}</i></button>{% endif %}{% endfor %}
+</div>
+<a class="pj-cta-mini" href="{{ about }}">{{ 'Discuss a task' if en else 'Обсудить задачу' }}</a>
+</aside>
+</div>
+</div>
 
-<style>
-.project-nav {
-  display: flex;
-  gap: 0.8rem;
-  flex-wrap: wrap;
-  margin-bottom: 2.5rem;
-}
-
-.project-nav a {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 0.8rem;
-  color: #cc0000;
-  text-decoration: none !important;
-  border: 1px solid #cc000044;
-  padding: 0.3rem 0.9rem;
-  transition: border-color 0.2s, color 0.2s;
-}
-
-.project-nav a:hover {
-  border-color: #cc0000;
-  color: #ffffff;
-}
-
-.category-title {
-  font-family: 'Share Tech Mono', monospace;
-  color: #cc0000 !important;
-  border-bottom: 1px solid #cc000044;
-  padding-bottom: 0.6rem;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  font-size: 1rem !important;
-}
-
-.category-title::after {
-  display: none !important;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-.project-card {
-  border: 1px solid #cc000033;
-  padding: 1.5rem;
-  background: #0a0000;
-  transition: border-color 0.2s, box-shadow 0.2s;
-  display: flex;
-  flex-direction: column;
-}
-
-.project-card:hover {
-  border-color: #cc0000;
-  box-shadow: 0 0 20px #cc000022;
-}
-
-.project-shot {
-  margin: -1.5rem -1.5rem 1.2rem -1.5rem;
-  overflow: hidden;
-  border-bottom: 1px solid #cc000033;
-  background: #000000;
-}
-
-.project-shot img {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
-}
-
-.shot-thumbs {
-  display: flex;
-  gap: 0.5rem;
-  margin: -0.4rem 0 1.1rem;
-}
-
-.shot-thumb {
-  flex: 1;
-  max-width: 25%;
-  padding: 0;
-  border: 1px solid #cc000033;
-  background: #000;
-  cursor: pointer;
-  opacity: 0.55;
-  transition: opacity 0.2s, border-color 0.2s;
-}
-
-.shot-thumb img {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
-}
-
-.shot-thumb:hover, .shot-thumb.active {
-  opacity: 1;
-  border-color: #cc0000;
-}
-
-.project-header {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.5rem;
-}
-
-.project-header h3 {
-  margin: 0 !important;
-}
-
-.project-header h3::after {
-  display: none !important;
-}
-
-.project-stack {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 0.75rem;
-  color: #cc0000;
-  border: 1px solid #cc000044;
-  padding: 0.1rem 0.5rem;
-  white-space: nowrap;
-}
-
-.project-desc {
-  color: #aaaaaa;
-  margin-bottom: 0.8rem;
-}
-
-.project-features {
-  color: #dddddd;
-  padding-left: 1.2rem;
-  margin-bottom: 1rem;
-}
-
-.project-features li {
-  margin-bottom: 0.3rem;
-  font-size: 0.9rem;
-}
-
-.md-typeset details.project-code {
-  margin: 0 0 1rem;
-  border: 1px solid #cc000033 !important;
-  border-radius: 0;
-  background: #050000;
-  box-shadow: none;
-  font-size: inherit;
-}
-
-.md-typeset .project-code > summary {
-  background: transparent !important;
-  border: none !important;
-}
-
-.md-typeset .project-code > summary::after {
-  display: none;
-}
-
-.md-typeset .project-code > summary {
-  cursor: pointer;
-  padding: 0.5rem 0.8rem;
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 0.8rem;
-  color: #ff6666;
-  user-select: none;
-  list-style: none;
-}
-
-.project-code summary::-webkit-details-marker {
-  display: none;
-}
-
-.md-typeset .project-code > summary::before {
-  content: '▶ ';
-  position: static;
-  background: none;
-  -webkit-mask-image: none;
-  mask-image: none;
-  width: auto;
-  height: auto;
-  font-size: 0.7rem;
-}
-
-.md-typeset .project-code[open] > summary::before {
-  content: '▼ ';
-  transform: none;
-}
-
-.project-code summary:hover {
-  color: #ffffff;
-}
-
-.project-code pre {
-  margin: 0;
-  padding: 0.8rem;
-  overflow-x: auto;
-  border-top: 1px solid #cc000033;
-}
-
-.project-code code {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 0.8rem;
-  line-height: 1.5;
-  color: #dddddd;
-  white-space: pre;
-}
-
-.project-link {
-  font-family: 'Share Tech Mono', monospace;
-  color: #ff6666 !important;
-  text-decoration: none !important;
-  border: none !important;
-  transition: color 0.2s;
-  margin-top: auto;
-}
-
-.project-link:hover {
-  color: #ffffff !important;
-}
-</style>
-
-<script>
-document.querySelectorAll('.project-card').forEach(function (card) {
-  var main = card.querySelector('.shot-main');
-  card.querySelectorAll('.shot-thumb').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      main.src = btn.dataset.src;
-      card.querySelectorAll('.shot-thumb').forEach(function (b) { b.classList.remove('active'); });
-      btn.classList.add('active');
-    });
-  });
-});
-</script>
+<script src="/javascripts/projects.js" defer></script>
