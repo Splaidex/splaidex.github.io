@@ -1,0 +1,892 @@
+
+<!doctype html>
+<html lang="uk" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Коллекция моих полезных Python-скриптов">
+      
+      
+        <meta name="author" content="SplaidEX">
+      
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../about/">
+      
+      
+        
+          <link rel="alternate" href="../../projects/" hreflang="ru">
+        
+          <link rel="alternate" href="../../en/projects/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="uk">
+        
+      
+      
+      <link rel="icon" href="../../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Проєкти - Python Портфолио — SplaidEX</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+
+<style>
+  #loader {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: #000000;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  #loader-line {
+    width: 0%;
+    height: 2px;
+    background: #cc0000;
+    position: absolute;
+    top: 50%;
+    box-shadow: 0 0 12px #cc0000;
+    transition: width 0.6s ease;
+  }
+
+  #loader-text {
+    font-family: 'Share Tech Mono', monospace;
+    color: #ffffff;
+    font-size: 2rem;
+    letter-spacing: 0.3em;
+    opacity: 0;
+    animation: fadeIn 0.5s ease 0.3s forwards;
+  }
+
+  #loader-text span {
+    color: #cc0000;
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+</style>
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Хедер">
+    <a href="../" title="Python Портфолио — SplaidEX" class="md-header__button md-logo" aria-label="Python Портфолио — SplaidEX" data-md-component="logo">
+      
+  <img src="../../assets/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Python Портфолио — SplaidEX
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Проєкти
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Обрати мову">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../projects/" hreflang="ru" class="md-select__link">
+              Русский
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../en/projects/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="uk" class="md-select__link">
+              Українська
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Пошук" placeholder="Пошук" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Шукати">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистити" aria-label="Очистити" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Пошук розпочато
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Вкладки" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Головна
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Проєкти
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Про мене
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Навігація" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="Python Портфолио — SplaidEX" class="md-nav__button md-logo" aria-label="Python Портфолио — SplaidEX" data-md-component="logo">
+      
+  <img src="../../assets/logo.png" alt="logo">
+
+    </a>
+    Python Портфолио — SplaidEX
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Головна
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проєкти
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Про мене
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Зміст">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+  
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+<div id="loader">
+  <div id="loader-line"></div>
+  <div id="loader-text">Splaid<span>EX</span></div>
+</div>
+
+                  
+  
+
+
+
+
+<p><link rel="stylesheet" href="/stylesheets/projects.css"></p>
+<div class="pj">
+<div class="pj-prompt"><span>splaidex@portfolio:~$</span> ls ./projects <i class="pj-caret"></i></div>
+<h1 class="pj-h1">Проєкти<b>_</b></h1>
+<p class="pj-sub">Сервіси та програми, які <em>економлять час</em>: конструктор сайтів, контроль резервного живлення, збір даних із сайтів, порядок у файлах, обробка фото й відео. Кожен проєкт я зробив сам — від ідеї до готового продукту.</p>
+<div class="pj-layout">
+<div class="pj-list">
+
+
+
+
+<article class="pj-item" data-cat="web">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>apellexa.tech</span><span class="pj-n"><b>1</b> / 4</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/apellexa/1.webp" alt="APELLEXA — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/apellexa/2.webp" alt="APELLEXA — скриншот 2" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/apellexa/3.webp" alt="APELLEXA — скриншот 3" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/apellexa/4.webp" alt="APELLEXA — скриншот 4" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><button type="button" aria-label="3" aria-current="false"></button><button type="button" aria-label="4" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Сайти та вебсервіси</div>
+<h2 class="pj-title">Конструктор сайтів без коду</h2>
+<div class="pj-name">APELLEXA<a href="https://apellexa.tech" target="_blank" rel="noopener">відкрити сайт ↗</a></div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Сайт від студії — це дорого й довго, а прості конструктори видають однакові шаблонні сторінки.</p></div>
+<div class="sol"><b>Рішення</b><p>Онлайн-сервіс, де будь-хто збирає гарний сайт із готових блоків і шаблонів — з анімацією та без жодного рядка коду.</p></div>
+</div>
+<ul class="pj-feats"><li>20+ готових секцій: тексти, галереї, відео, тарифи, форми, FAQ</li><li>Готові шаблони для кафе, фітнесу, клінік, магазинів і не тільки</li><li>Сайт сам підлаштовується під телефон</li><li>Анімація для кожного елемента — без програмування</li><li>Платні тарифи з онлайн-оплатою, інтерфейс трьома мовами</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Малому бізнесу</span><span>Фрилансерам і агенціям</span><span>Тим, кому потрібен сайт за вечір</span></div>
+
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="energy">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>PowerION</span><span class="pj-n"><b>1</b> / 6</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/powerion/1.webp" alt="PowerION — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/powerion/2.webp" alt="PowerION — скриншот 2" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/powerion/3.webp" alt="PowerION — скриншот 3" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/powerion/4.webp" alt="PowerION — скриншот 4" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/powerion/5.webp" alt="PowerION — скриншот 5" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/powerion/6.webp" alt="PowerION — скриншот 6" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><button type="button" aria-label="3" aria-current="false"></button><button type="button" aria-label="4" aria-current="false"></button><button type="button" aria-label="5" aria-current="false"></button><button type="button" aria-label="6" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Енергетика та пристрої</div>
+<h2 class="pj-title">Стежить за акумулятором, коли немає світла</h2>
+<div class="pj-name">PowerION</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Коли вимикають світло, ніхто не знає, скільки ще протримається акумулятор, — і техніка вимикається в найневідповідніший момент.</p></div>
+<div class="sol"><b>Рішення</b><p>Програма підключається до будь-якого гібридного інвертора й у реальному часі показує заряд, на скільки ще вистачить акумулятора і коли наступне відключення. Якщо заряд падає — попереджає і підказує, що вимкнути.</p></div>
+</div>
+<ul class="pj-feats"><li>Працює з будь-яким гібридним інвертором через донгл Solarman</li><li>Показує заряд і точний час до вимкнення або повного заряджання</li><li>Сама підтягує графік відключень ДТЕК для вашої черги</li><li>Попереджає про критичний заряд і дає список, що вимкнути</li><li>Віджет на робочому столі, доступ із телефона, інтерфейс RU / UA</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Клубам, офісам і магазинам</span><span>Будинкам із сонячними станціями</span><span>Усім, у кого є резервне живлення</span></div>
+
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="data">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>OLX Monitor</span><span class="pj-n"><b>1</b> / 2</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/olx-monitor/1.webp" alt="OLX Monitor — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/olx-monitor/2.webp" alt="OLX Monitor — скриншот 2" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Парсери та збір даних</div>
+<h2 class="pj-title">Стежить за OLX замість вас</h2>
+<div class="pj-name">OLX Monitor</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Вигідні оголошення розбирають за лічені хвилини, а цілий день оновлювати сторінку пошуку вручну неможливо.</p></div>
+<div class="sol"><b>Рішення</b><p>Програма сама перевіряє ваші пошуки й одразу повідомляє про нове оголошення — звуком і сповіщенням.</p></div>
+</div>
+<ul class="pj-feats"><li>Скільки завгодно пошуків одночасно, з усіма фільтрами OLX</li><li>Відсіює зайве за стоп-словами</li><li>Працює тихо у фоні й запускається разом із комп'ютером</li><li>Інтерфейс російською, українською та англійською</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Перекупникам</span><span>Тим, хто шукає авто чи квартиру</span><span>Магазинам, що стежать за цінами</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PyQt6</span><span>requests</span><span>BeautifulSoup</span></div>
+<div class="pj-code"><header>приклад коду</header><pre>def get_offers(url: str) -&gt; dict:
+    resp = requests.get(url, headers=HEADERS, timeout=15)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, &#34;html.parser&#34;)
+    offers = {}
+    for card in soup.select(&#39;[data-cy=&#34;l-card&#34;]&#39;):
+        ad_id = card.get(&#34;id&#34;) or card.get(&#34;data-id&#34;)
+        link = card.find(&#34;a&#34;, href=True)
+        title = card.find([&#34;h6&#34;, &#34;h3&#34;, &#34;p&#34;])
+        offers[str(ad_id)] = {
+            &#34;title&#34;: title.get_text(strip=True) if title else &#34;Без названия&#34;,
+            &#34;href&#34;: urljoin(&#34;https://www.olx.ua&#34;, link[&#34;href&#34;]) if link else &#34;&#34;,
+        }
+    return offers
+</pre></div>
+</details>
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="data">
+<div class="pj-slider">
+<div class="pj-viewport">
+<div class="pj-bar"><span>SteamParser</span><span class="pj-dots3"></span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/steam-parser/1.webp" alt="SteamParser — скриншот 1" loading="lazy" draggable="false"></div></div>
+</div>
+
+</div>
+<div class="pj-info">
+<div class="pj-cat">Парсери та збір даних</div>
+<h2 class="pj-title">Завантажує всі скриншоти гри зі Steam</h2>
+<div class="pj-name">SteamParser</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Зберігати сотні картинок зі спільноти Steam по одній — це години одноманітних кліків.</p></div>
+<div class="sol"><b>Рішення</b><p>Вказуєте гру — програма сама завантажує всі користувацькі скриншоти в максимальній якості.</p></div>
+</div>
+<ul class="pj-feats"><li>Завантажує швидко: до 10 файлів одночасно</li><li>Без обмежень за кількістю і без повторів</li><li>Можна зупинити будь-якої миті</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Блогерам і авторам оглядів</span><span>Дизайнерам</span><span>Тим, хто збирає бази картинок</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PySide6</span><span>requests</span><span>BeautifulSoup</span></div>
+<div class="pj-code"><header>приклад коду</header><pre>executor = ThreadPoolExecutor(max_workers=10)
+while not self._stop:
+    html = session.get(page_url(page), timeout=30).json().get(&#34;results_html&#34;, &#34;&#34;)
+    imgs = BeautifulSoup(html, &#34;html.parser&#34;).select(&#34;img.apphub_CardContentPreviewImage&#34;)
+    if not imgs:
+        break
+    for img in imgs:
+        url = img[&#34;srcset&#34;].split(&#34;,&#34;)[-1].split()[0]  # самое большое разрешение
+        if url not in seen:
+            seen.add(url)
+            executor.submit(fetch, idx, url)
+            idx += 1
+    page += 1
+</pre></div>
+</details>
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="automation">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>JsonGen</span><span class="pj-n"><b>1</b> / 3</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/jsongen/1.webp" alt="JsonGen — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/jsongen/2.webp" alt="JsonGen — скриншот 2" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/jsongen/3.webp" alt="JsonGen — скриншот 3" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><button type="button" aria-label="3" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Робота з файлами</div>
+<h2 class="pj-title">Перетворює таблицю на готовий каталог для застосунку</h2>
+<div class="pj-name">JsonGen</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Каталоги для ігор і застосунків (моди, скіни, карти) збирають вручну в спеціальному форматі — довго й легко помилитися.</p></div>
+<div class="sol"><b>Рішення</b><p>Вставляєте дані стовпцями або завантажуєте таблицю — програма видає готовий файл каталогу та інструкцію до нього.</p></div>
+</div>
+<ul class="pj-feats"><li>Одразу показує, що вийде в результаті</li><li>Розуміє таблиці, вивантажені з Excel</li><li>Уміє приховувати внутрішню структуру даних від сторонніх</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Розробникам ігор і модів</span><span>Власникам каталогів</span><span>Командам, які часто оновлюють дані</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PyQt6</span><span>JSON</span><span>CSV</span></div>
+<div class="pj-code"><header>приклад коду</header><pre>def random_key(rng=random, length=10):
+    return &#34;&#34;.join(rng.choices(string.ascii_lowercase + string.digits, k=length))
+
+# обфускация: настоящее имя ключа → случайное, расшифровка уходит в README.md
+out_name = {c.name: (self.key_map[c.name] if obfuscate else c.name) for c in keys}
+</pre></div>
+</details>
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="automation">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>Перемістити</span><span class="pj-n"><b>1</b> / 3</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/peremestit/1.webp" alt="Перемістити — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/peremestit/2.webp" alt="Перемістити — скриншот 2" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/peremestit/3.webp" alt="Перемістити — скриншот 3" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><button type="button" aria-label="3" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Робота з файлами</div>
+<h2 class="pj-title">Збирає потрібні файли за списком</h2>
+<div class="pj-name">Перемістити</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>В архіві тисячі файлів, а потрібні лише ті, що перелічені в таблиці. Шукати їх вручну — довго й з помилками.</p></div>
+<div class="sol"><b>Рішення</b><p>Завантажуєте список — програма сама знаходить файли в усіх папках і копіює або переносить їх в одне місце.</p></div>
+</div>
+<ul class="pj-feats"><li>Спочатку показує, що знайшлося, нічого не чіпаючи</li><li>Останню дію можна скасувати</li><li>Наприкінці — звіт: що знайдено, а що ні</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Офісам і бухгалтерії</span><span>Фотографам</span><span>Усім, хто працює з великими архівами</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PyQt6</span><span>CSV</span><span>QThread</span></div>
+<div class="pj-code"><header>приклад коду</header><pre>def read_table(path):
+    &#34;&#34;&#34;Угадывает кодировку и разделитель. Без разделителя — одна колонка.&#34;&#34;&#34;
+    raw = open(path, &#34;rb&#34;).read()
+    for enc in (&#34;utf-8-sig&#34;, &#34;cp1251&#34;):
+        try:
+            text = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    try:
+        delim = csv.Sniffer().sniff(text[:8192], delimiters=&#34;,;\t|&#34;).delimiter
+    except csv.Error:
+        delim = None
+    lines = text.splitlines()
+    return list(csv.reader(lines, delimiter=delim)) if delim else [[l] for l in lines]
+</pre></div>
+</details>
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="media">
+<div class="pj-slider multi">
+<div class="pj-viewport">
+<div class="pj-bar"><span>Dupdel</span><span class="pj-n"><b>1</b> / 4</span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/dupdel/1.webp" alt="Dupdel — скриншот 1" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/dupdel/2.webp" alt="Dupdel — скриншот 2" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/dupdel/3.webp" alt="Dupdel — скриншот 3" loading="lazy" draggable="false"></div><div class="pj-slide"><img src="/assets/projects/dupdel/4.webp" alt="Dupdel — скриншот 4" loading="lazy" draggable="false"></div></div>
+</div>
+<button type="button" class="pj-arrow prev" aria-label="Назад" disabled>‹</button><button type="button" class="pj-arrow next" aria-label="Вперед">›</button>
+<div class="pj-dots"><button type="button" aria-label="1" aria-current="true"></button><button type="button" aria-label="2" aria-current="false"></button><button type="button" aria-label="3" aria-current="false"></button><button type="button" aria-label="4" aria-current="false"></button><span class="pj-hint">гортайте ←→</span></div>
+</div>
+<div class="pj-info">
+<div class="pj-cat">Фото та відео</div>
+<h2 class="pj-title">Знаходить однакові фото та звільняє місце</h2>
+<div class="pj-name">Dupdel</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Ті самі фото накопичуються в різних розмірах і форматах, а звичайний пошук дублікатів їх не помічає.</p></div>
+<div class="sol"><b>Рішення</b><p>Програма порівнює самі зображення, а не назви файлів, і показує схожі фото поруч — залишається вибрати, яке залишити.</p></div>
+</div>
+<ul class="pj-feats"><li>Знаходить копії навіть після стиснення і зміни формату</li><li>Підказує, у якої копії якість краща</li><li>Видаляє в кошик — завжди можна відновити</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Фотографам</span><span>SMM-спеціалістам</span><span>Усім, у кого великий фотоархів</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PyQt6</span><span>Pillow</span><span>ImageHash</span></div>
+<div class="pj-code"><header>приклад коду</header><pre># сравнение pHash: число различающихся бит = расстояние Хэмминга
+for i in range(n):
+    hi = hashes[i]
+    for j in range(i + 1, n):
+        d = (hi ^ hashes[j]).bit_count()
+        if d &lt;= self.threshold:
+            found.append((infos[i], infos[j], d))
+
+found.sort(key=lambda p: p[2])  # самые похожие — первыми
+</pre></div>
+</details>
+</div>
+</article>
+
+
+
+
+<article class="pj-item" data-cat="media">
+<div class="pj-slider">
+<div class="pj-viewport">
+<div class="pj-bar"><span>WMCut</span><span class="pj-dots3"></span></div>
+<div class="pj-track"><div class="pj-slide on"><img src="/assets/projects/wmcut.svg" alt="WMCut — скриншот 1" loading="lazy" draggable="false"></div></div>
+</div>
+
+</div>
+<div class="pj-info">
+<div class="pj-cat">Фото та відео</div>
+<h2 class="pj-title">Прибирає написи та логотипи з відео</h2>
+<div class="pj-name">WMCut</div>
+<div class="pj-ps">
+<div><b>Задача</b><p>Старий логотип чи напис поверх власного ролика заважає використати його знову.</p></div>
+<div class="sol"><b>Рішення</b><p>Обводите мишею місце з написом — програма акуратно зафарбовує його, підбираючи фон довкола.</p></div>
+</div>
+<ul class="pj-feats"><li>Відео видно просто в програмі</li><li>Можна виділити одразу кілька місць</li></ul>
+
+<div class="pj-fit"><b>Кому знадобиться:</b><span>Монтажерам</span><span>SMM-спеціалістам</span></div>
+<details class="pj-dev"><summary>Для розробників: технології та код</summary>
+<div class="pj-stack"><span>Python</span><span>PyQt6</span><span>OpenCV</span></div>
+<div class="pj-code"><header>приклад коду</header><pre>def clean_regions(frame: np.ndarray, boxes: list[tuple]) -&gt; np.ndarray:
+    mask = np.zeros(frame.shape[:2], dtype=np.uint8)
+    for x, y, w, h in boxes:
+        mask[y:y + h, x:x + w] = 255
+    return cv2.inpaint(frame, mask, 5, cv2.INPAINT_TELEA)
+</pre></div>
+</details>
+</div>
+</article>
+
+<section class="pj-cta">
+<div><h3>Потрібна схожа програма під ваше завдання?</h3>
+<p>Опишіть, що зараз доводиться робити вручну, — підкажу, чи можна це автоматизувати і як.</p></div>
+<a class="pj-btn" href="/uk/about/">Обговорити задачу</a>
+</section>
+</div>
+<aside class="pj-side" aria-label="Фільтр проєктів">
+<h4><span>//</span> Категорії</h4>
+<div class="pj-flags">
+<button type="button" class="pj-flag" data-f="all" aria-pressed="true">Усі проєкти<i>8</i></button>
+<button type="button" class="pj-flag" data-f="web" aria-pressed="false">Сайти та вебсервіси<i>1</i></button><button type="button" class="pj-flag" data-f="energy" aria-pressed="false">Енергетика та пристрої<i>1</i></button><button type="button" class="pj-flag" data-f="data" aria-pressed="false">Парсери та збір даних<i>2</i></button><button type="button" class="pj-flag" data-f="automation" aria-pressed="false">Робота з файлами<i>2</i></button><button type="button" class="pj-flag" data-f="media" aria-pressed="false">Фото та відео<i>2</i></button>
+</div>
+<a class="pj-cta-mini" href="/uk/about/">Обговорити задачу</a>
+</aside>
+</div>
+</div>
+
+<script src="/javascripts/projects.js" defer></script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+
+<script>
+  window.addEventListener('load', function() {
+    const line = document.getElementById('loader-line');
+    const loader = document.getElementById('loader');
+
+    line.style.width = '100%';
+
+    setTimeout(function() {
+      loader.style.transition = 'opacity 0.5s ease';
+      loader.style.opacity = '0';
+      setTimeout(function() {
+        loader.style.display = 'none';
+      }, 500);
+    }, 900);
+  });
+</script>
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+<footer class="md-footer">
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+        &copy; 2025 SplaidEX
+      </div>
+      <div class="md-social">
+        <a href="https://www.instagram.com/splaidex_python" target="_blank" style="margin-right: 12px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://t.me/imwaited" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "content.code.copy", "search.suggest", "navigation.path"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0456\u0439\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u0421\u043a\u043e\u043f\u0456\u044e\u0432\u0430\u0442\u0438 \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0429\u0435 1 \u0437\u0431\u0456\u0433 \u043d\u0430 \u0446\u0456\u0439 \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456", "search.result.more.other": "\u0429\u0435 # \u0437\u0431\u0456\u0433\u0456\u0432 \u043d\u0430 \u0446\u0456\u0439 \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456", "search.result.none": "\u0417\u0431\u0456\u0433\u0456\u0432 \u043d\u0435 \u0437\u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u0417\u043d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0437\u0431\u0456\u0433", "search.result.other": "\u0417\u043d\u0430\u0439\u0434\u0435\u043d\u043e # \u0437\u0431\u0456\u0433\u0456\u0432", "search.result.placeholder": "\u0420\u043e\u0437\u043f\u043e\u0447\u043d\u0456\u0442\u044c \u043f\u0438\u0441\u0430\u0442\u0438 \u0434\u043b\u044f \u043f\u043e\u0448\u0443\u043a\u0443", "search.result.term.missing": "\u041d\u0435 \u0437\u043d\u0430\u0439\u0434\u0435\u043d\u043e \u0437\u0430\u043f\u0438\u0442\u0443", "select.version": "\u041e\u0431\u0440\u0430\u0442\u0438 \u0432\u0435\u0440\u0441\u0456\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/bg.js"></script>
+      
+    
+  </body>
+</html>
