@@ -3,18 +3,23 @@ extra:
   - id: web
     title: Сайты и веб-сервисы
     title_en: Websites & web services
+    title_uk: "Сайти та вебсервіси"
   - id: energy
     title: Энергетика и устройства
     title_en: Energy & devices
+    title_uk: "Енергетика та пристрої"
   - id: data
     title: Парсеры и сбор данных
     title_en: Parsers & data collection
+    title_uk: "Парсери та збір даних"
   - id: automation
     title: Работа с файлами
     title_en: File automation
+    title_uk: "Робота з файлами"
   - id: media
     title: Фото и видео
     title_en: Photo & video
+    title_uk: "Фото та відео"
   projects:
   - name: APELLEXA
     category: web
@@ -26,12 +31,16 @@ extra:
     - /assets/projects/apellexa/4.webp
     title: Конструктор сайтов без кода
     title_en: No-code website builder
+    title_uk: "Конструктор сайтів без коду"
     description: Онлайн-конструктор сайтов из готовых блоков и шаблонов — с анимацией и без кода.
     description_en: An online website builder with ready-made blocks and templates — animated, no code required.
+    description_uk: "Онлайн-конструктор сайтів із готових блоків і шаблонів — з анімацією та без коду."
     problem: Сайт у студии — это дорого и долго, а простые конструкторы выдают одинаковые шаблонные страницы.
     problem_en: A website from an agency is expensive and slow, while simple builders produce the same cookie-cutter pages.
+    problem_uk: "Сайт від студії — це дорого й довго, а прості конструктори видають однакові шаблонні сторінки."
     solution: Онлайн-сервис, где любой человек собирает красивый сайт из готовых блоков и шаблонов — с анимацией и без единой строчки кода.
     solution_en: An online service where anyone can build a beautiful website from ready-made blocks and templates — animated, without a single line of code.
+    solution_uk: "Онлайн-сервіс, де будь-хто збирає гарний сайт із готових блоків і шаблонів — з анімацією та без жодного рядка коду."
     features:
     - '20+ готовых секций: тексты, галереи, видео, тарифы, формы, FAQ'
     - Готовые шаблоны для кафе, фитнеса, клиник, магазинов и не только
@@ -44,6 +53,12 @@ extra:
     - Every site adapts to phones automatically
     - Animation for any element — no programming
     - Paid plans with online payment, interface in three languages
+    features_uk:
+    - "20+ готових секцій: тексти, галереї, відео, тарифи, форми, FAQ"
+    - "Готові шаблони для кафе, фітнесу, клінік, магазинів і не тільки"
+    - "Сайт сам підлаштовується під телефон"
+    - "Анімація для кожного елемента — без програмування"
+    - "Платні тарифи з онлайн-оплатою, інтерфейс трьома мовами"
     audience:
     - Малому бизнесу
     - Фрилансерам и агентствам
@@ -52,6 +67,10 @@ extra:
     - Small businesses
     - Freelancers and agencies
     - Anyone who needs a site in one evening
+    audience_uk:
+    - "Малому бізнесу"
+    - "Фрилансерам і агенціям"
+    - "Тим, кому потрібен сайт за вечір"
   - name: PowerION
     category: energy
     images:
@@ -63,12 +82,16 @@ extra:
     - /assets/projects/powerion/6.webp
     title: Следит за аккумулятором, когда нет света
     title_en: Keeps an eye on your battery during blackouts
+    title_uk: "Стежить за акумулятором, коли немає світла"
     description: Контроль заряда аккумулятора для любого гибридного инвертора — время до отключения, график отключений и предупреждения.
     description_en: Battery charge monitor for any hybrid inverter — time until shutdown, outage schedule and alerts.
+    description_uk: "Контроль заряду акумулятора для будь-якого гібридного інвертора — час до вимкнення, графік відключень і попередження."
     problem: Когда отключают свет, никто не знает, сколько ещё продержится аккумулятор, — и техника выключается в самый неподходящий момент.
     problem_en: During a blackout nobody knows how long the battery will last — and everything shuts down at the worst moment.
+    problem_uk: "Коли вимикають світло, ніхто не знає, скільки ще протримається акумулятор, — і техніка вимикається в найневідповідніший момент."
     solution: Программа подключается к любому гибридному инвертору и в реальном времени показывает заряд, сколько ещё хватит аккумулятора и когда следующее отключение. Если заряд падает — предупреждает и подсказывает, что выключить.
     solution_en: The app connects to any hybrid inverter and shows in real time the charge, how long the battery will last and when the next outage is. When the charge drops, it warns you and suggests what to switch off.
+    solution_uk: "Програма підключається до будь-якого гібридного інвертора й у реальному часі показує заряд, на скільки ще вистачить акумулятора і коли наступне відключення. Якщо заряд падає — попереджає і підказує, що вимкнути."
     features:
     - Работает с любым гибридным инвертором через донгл Solarman
     - Показывает заряд и точное время до отключения или полной зарядки
@@ -81,6 +104,12 @@ extra:
     - Pulls the DTEK outage schedule for your group automatically
     - Warns about critical charge and gives a checklist of what to switch off
     - Desktop widget, access from phones, RU / UA interface
+    features_uk:
+    - "Працює з будь-яким гібридним інвертором через донгл Solarman"
+    - "Показує заряд і точний час до вимкнення або повного заряджання"
+    - "Сама підтягує графік відключень ДТЕК для вашої черги"
+    - "Попереджає про критичний заряд і дає список, що вимкнути"
+    - "Віджет на робочому столі, доступ із телефона, інтерфейс RU / UA"
     audience:
     - Клубам, офисам и магазинам
     - Домам с солнечными станциями
@@ -89,6 +118,10 @@ extra:
     - Clubs, offices and shops
     - Homes with solar systems
     - Anyone with backup power
+    audience_uk:
+    - "Клубам, офісам і магазинам"
+    - "Будинкам із сонячними станціями"
+    - "Усім, у кого є резервне живлення"
   - name: OLX Monitor
     category: data
     stack: Python, PyQt6, requests, BeautifulSoup
@@ -97,12 +130,16 @@ extra:
     - /assets/projects/olx-monitor/2.webp
     title: Следит за OLX вместо вас
     title_en: Watches OLX for you
+    title_uk: "Стежить за OLX замість вас"
     description: Следит за поисковыми запросами на OLX и сразу сообщает о новых объявлениях — со звуком и уведомлением в трее.
     description_en: Watches OLX search queries and instantly reports new listings — with a sound and a tray notification.
+    description_uk: "Стежить за пошуковими запитами на OLX і одразу повідомляє про нові оголошення — звуком і сповіщенням у треї."
     problem: Выгодные объявления разбирают за минуты, а весь день обновлять страницу поиска вручную невозможно.
     problem_en: Good deals are gone within minutes, and nobody can refresh a search page by hand all day.
+    problem_uk: "Вигідні оголошення розбирають за лічені хвилини, а цілий день оновлювати сторінку пошуку вручну неможливо."
     solution: Программа сама проверяет ваши поиски и сразу сообщает о новом объявлении — звуком и уведомлением.
     solution_en: The app checks your searches on its own and tells you about every new listing right away — with a sound and a notification.
+    solution_uk: "Програма сама перевіряє ваші пошуки й одразу повідомляє про нове оголошення — звуком і сповіщенням."
     features:
     - Сколько угодно поисков одновременно, со всеми фильтрами OLX
     - Отсеивает ненужное по стоп-словам
@@ -113,6 +150,11 @@ extra:
     - Filters out noise with stop words
     - Runs quietly in the background and starts with the computer
     - Interface in Russian, Ukrainian and English
+    features_uk:
+    - "Скільки завгодно пошуків одночасно, з усіма фільтрами OLX"
+    - "Відсіює зайве за стоп-словами"
+    - "Працює тихо у фоні й запускається разом із комп'ютером"
+    - "Інтерфейс російською, українською та англійською"
     audience:
     - Перекупщикам
     - Тем, кто ищет авто или квартиру
@@ -121,6 +163,10 @@ extra:
     - Resellers
     - People looking for a car or a flat
     - Shops tracking prices
+    audience_uk:
+    - "Перекупникам"
+    - "Тим, хто шукає авто чи квартиру"
+    - "Магазинам, що стежать за цінами"
     code: |
       def get_offers(url: str) -> dict:
           resp = requests.get(url, headers=HEADERS, timeout=15)
@@ -143,12 +189,16 @@ extra:
     - /assets/projects/steam-parser/1.webp
     title: Скачивает все скриншоты игры из Steam
     title_en: Downloads every screenshot of a game from Steam
+    title_uk: "Завантажує всі скриншоти гри зі Steam"
     description: Скачивает все пользовательские скриншоты игры из Steam Community по App ID.
     description_en: Downloads all user screenshots of a game from the Steam Community by App ID.
+    description_uk: "Завантажує всі користувацькі скриншоти гри зі Steam Community за App ID."
     problem: Сохранять сотни картинок из сообщества Steam по одной — это часы однообразных кликов.
     problem_en: Saving hundreds of Steam Community images one by one means hours of repetitive clicking.
+    problem_uk: "Зберігати сотні картинок зі спільноти Steam по одній — це години одноманітних кліків."
     solution: Указываете игру — программа сама скачивает все пользовательские скриншоты в максимальном качестве.
     solution_en: Pick a game — the app downloads all user screenshots in full quality by itself.
+    solution_uk: "Вказуєте гру — програма сама завантажує всі користувацькі скриншоти в максимальній якості."
     features:
     - 'Качает быстро: до 10 файлов одновременно'
     - Без ограничений по количеству и без повторов
@@ -157,6 +207,10 @@ extra:
     - 'Fast: up to 10 files at once'
     - No limits and no duplicates
     - Can be stopped at any moment
+    features_uk:
+    - "Завантажує швидко: до 10 файлів одночасно"
+    - "Без обмежень за кількістю і без повторів"
+    - "Можна зупинити будь-якої миті"
     audience:
     - Блогерам и авторам обзоров
     - Дизайнерам
@@ -165,6 +219,10 @@ extra:
     - Bloggers and reviewers
     - Designers
     - Anyone building image collections
+    audience_uk:
+    - "Блогерам і авторам оглядів"
+    - "Дизайнерам"
+    - "Тим, хто збирає бази картинок"
     code: |
       executor = ThreadPoolExecutor(max_workers=10)
       while not self._stop:
@@ -188,12 +246,16 @@ extra:
     - /assets/projects/jsongen/3.webp
     title: Превращает таблицу в готовый каталог для приложения
     title_en: Turns a spreadsheet into a ready-to-use app catalog
+    title_uk: "Перетворює таблицю на готовий каталог для застосунку"
     description: 'Генератор JSON-каталогов (моды, скины, карты): вставляешь колонки данных — получаешь готовую структуру с обфускацией ключей и README.'
     description_en: 'JSON catalog generator (mods, skins, maps): paste data columns and get a ready structure with obfuscated keys and a README.'
+    description_uk: "Генератор JSON-каталогів (моди, скіни, карти): вставляєш колонки даних — отримуєш готову структуру з обфускацією ключів і README."
     problem: Каталоги для игр и приложений (моды, скины, карты) собирают вручную в специальном формате — долго и легко ошибиться.
     problem_en: Catalogs for games and apps (mods, skins, maps) are assembled by hand in a special format — slow and error-prone.
+    problem_uk: "Каталоги для ігор і застосунків (моди, скіни, карти) збирають вручну в спеціальному форматі — довго й легко помилитися."
     solution: Вставляете данные столбцами или загружаете таблицу — программа выдаёт готовый файл каталога и инструкцию к нему.
     solution_en: Paste data in columns or load a spreadsheet — the app produces a ready catalog file plus a guide to it.
+    solution_uk: "Вставляєте дані стовпцями або завантажуєте таблицю — програма видає готовий файл каталогу та інструкцію до нього."
     features:
     - Сразу показывает, что получится в итоге
     - Понимает таблицы, выгруженные из Excel
@@ -202,6 +264,10 @@ extra:
     - Shows the result as you type
     - Understands spreadsheets exported from Excel
     - Can hide the internal data structure from outsiders
+    features_uk:
+    - "Одразу показує, що вийде в результаті"
+    - "Розуміє таблиці, вивантажені з Excel"
+    - "Уміє приховувати внутрішню структуру даних від сторонніх"
     audience:
     - Разработчикам игр и модов
     - Владельцам каталогов
@@ -210,6 +276,10 @@ extra:
     - Game and mod developers
     - Catalog owners
     - Teams that update data often
+    audience_uk:
+    - "Розробникам ігор і модів"
+    - "Власникам каталогів"
+    - "Командам, які часто оновлюють дані"
     code: |
       def random_key(rng=random, length=10):
           return "".join(rng.choices(string.ascii_lowercase + string.digits, k=length))
@@ -218,6 +288,7 @@ extra:
       out_name = {c.name: (self.key_map[c.name] if obfuscate else c.name) for c in keys}
   - name: Переместить
     name_en: Peremestit
+    name_uk: "Перемістити"
     category: automation
     stack: Python, PyQt6, CSV, QThread
     images:
@@ -226,12 +297,16 @@ extra:
     - /assets/projects/peremestit/3.webp
     title: Собирает нужные файлы по списку
     title_en: Collects the files you need from a list
+    title_uk: "Збирає потрібні файли за списком"
     description: 'Переносит или копирует файлы по списку из CSV: собирает нужные файлы из большого архива в одну папку.'
     description_en: 'Moves or copies files listed in a CSV: collects the needed files from a large archive into one folder.'
+    description_uk: "Переносить або копіює файли за списком із CSV: збирає потрібні файли з великого архіву в одну папку."
     problem: В архиве тысячи файлов, а нужны только те, что перечислены в таблице. Искать их вручную — долго и с ошибками.
     problem_en: The archive holds thousands of files, but you need only the ones listed in a spreadsheet. Finding them by hand is slow and error-prone.
+    problem_uk: "В архіві тисячі файлів, а потрібні лише ті, що перелічені в таблиці. Шукати їх вручну — довго й з помилками."
     solution: Загружаете список — программа сама находит файлы во всех папках и копирует или переносит их в одно место.
     solution_en: Load the list — the app finds the files in every folder and copies or moves them into one place.
+    solution_uk: "Завантажуєте список — програма сама знаходить файли в усіх папках і копіює або переносить їх в одне місце."
     features:
     - Сначала показывает, что нашлось, ничего не трогая
     - Последнее действие можно отменить
@@ -240,6 +315,10 @@ extra:
     - Shows what it found first, without touching anything
     - The last operation can be undone
     - 'A final report: what was found and what was not'
+    features_uk:
+    - "Спочатку показує, що знайшлося, нічого не чіпаючи"
+    - "Останню дію можна скасувати"
+    - "Наприкінці — звіт: що знайдено, а що ні"
     audience:
     - Офисам и бухгалтерии
     - Фотографам
@@ -248,6 +327,10 @@ extra:
     - Offices and accounting
     - Photographers
     - Anyone working with large archives
+    audience_uk:
+    - "Офісам і бухгалтерії"
+    - "Фотографам"
+    - "Усім, хто працює з великими архівами"
     code: |
       def read_table(path):
           """Угадывает кодировку и разделитель. Без разделителя — одна колонка."""
@@ -274,12 +357,16 @@ extra:
     - /assets/projects/dupdel/4.webp
     title: Находит одинаковые фото и освобождает место
     title_en: Finds duplicate photos and frees up space
+    title_uk: "Знаходить однакові фото та звільняє місце"
     description: Находит визуальные дубликаты фотографий в папке — даже после ресайза, пережатия или смены формата — и помогает быстро удалить лишние копии.
     description_en: Finds visually duplicate photos in a folder — even after resizing, recompression or format change — and helps remove the extra copies fast.
+    description_uk: "Знаходить візуальні дублікати фотографій у папці — навіть після зміни розміру, перетискання чи зміни формату — і допомагає швидко видалити зайві копії."
     problem: Одни и те же фото копятся в разных размерах и форматах, а обычный поиск дубликатов их не замечает.
     problem_en: The same photos pile up in different sizes and formats, and ordinary duplicate finders miss them.
+    problem_uk: "Ті самі фото накопичуються в різних розмірах і форматах, а звичайний пошук дублікатів їх не помічає."
     solution: Программа сравнивает сами изображения, а не названия файлов, и показывает похожие фото рядом — остаётся выбрать, какое оставить.
     solution_en: The app compares the images themselves, not file names, and shows similar photos side by side — you just pick which one to keep.
+    solution_uk: "Програма порівнює самі зображення, а не назви файлів, і показує схожі фото поруч — залишається вибрати, яке залишити."
     features:
     - Находит копии даже после сжатия и смены формата
     - Подсказывает, у какой копии качество лучше
@@ -288,6 +375,10 @@ extra:
     - Finds copies even after compression or format change
     - Tells you which copy has better quality
     - Deletes to the Recycle Bin — always recoverable
+    features_uk:
+    - "Знаходить копії навіть після стиснення і зміни формату"
+    - "Підказує, у якої копії якість краща"
+    - "Видаляє в кошик — завжди можна відновити"
     audience:
     - Фотографам
     - SMM-специалистам
@@ -296,6 +387,10 @@ extra:
     - Photographers
     - Social media managers
     - Anyone with a big photo archive
+    audience_uk:
+    - "Фотографам"
+    - "SMM-спеціалістам"
+    - "Усім, у кого великий фотоархів"
     code: |
       # сравнение pHash: число различающихся бит = расстояние Хэмминга
       for i in range(n):
@@ -314,24 +409,34 @@ extra:
     - /assets/projects/wmcut.svg
     title: Убирает надписи и логотипы с видео
     title_en: Removes captions and logos from video
+    title_uk: "Прибирає написи та логотипи з відео"
     description: Инструмент для удаления вотермарок с видео
     description_en: A tool for removing watermarks from videos
+    description_uk: "Інструмент для видалення вотермарок із відео"
     problem: Старый логотип или надпись поверх своего ролика мешает использовать его заново.
     problem_en: An old logo or caption on top of your own clip stops you from reusing it.
+    problem_uk: "Старий логотип чи напис поверх власного ролика заважає використати його знову."
     solution: Обводите мышкой место с надписью — программа аккуратно закрашивает его, подбирая фон вокруг.
     solution_en: Outline the caption with the mouse — the app carefully paints it over, matching the surrounding background.
+    solution_uk: "Обводите мишею місце з написом — програма акуратно зафарбовує його, підбираючи фон довкола."
     features:
     - Видео видно прямо в программе
     - Можно выделить сразу несколько мест
     features_en:
     - Video preview right in the app
     - Several areas can be selected at once
+    features_uk:
+    - "Відео видно просто в програмі"
+    - "Можна виділити одразу кілька місць"
     audience:
     - Монтажёрам
     - SMM-специалистам
     audience_en:
     - Video editors
     - Social media managers
+    audience_uk:
+    - "Монтажерам"
+    - "SMM-спеціалістам"
     code: |
       def clean_regions(frame: np.ndarray, boxes: list[tuple]) -> np.ndarray:
           mask = np.zeros(frame.shape[:2], dtype=np.uint8)
@@ -370,6 +475,12 @@ plugins:
         Главная: Home
         Проекты: Projects
         Обо мне: About
+    - locale: uk
+      name: Українська
+      nav_translations:
+        Главная: Головна
+        Проекты: Проєкти
+        Обо мне: Про мене
 site_author: SplaidEX
 site_description: Коллекция моих полезных Python-скриптов
 site_name: Python Портфолио — SplaidEX
